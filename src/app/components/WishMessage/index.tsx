@@ -67,7 +67,7 @@ export function WishMessage() {
               <AnimatedText
                 key={messageIndex}
                 text={WISH_MESSAGES[messageIndex]}
-                speed={60}
+                speed={100}
                 onComplete={handleComplete}
               />
             </p>

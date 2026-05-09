@@ -11,7 +11,7 @@ export const INTRO_MESSAGES = {
 /* ---- PUZZLE GAME TEXT ---- */
 export const PUZZLE_MESSAGES = {
   title: '💕 Mend the Heart 💕',
-  hint: 'Left piece goes on the left, right piece goes on the right',
+  hint: 'Left piece goes on the left, right piece goes on the right )',
 };
 
 /* ---- SUCCESS SCREEN TEXT ---- */
@@ -23,15 +23,17 @@ export const SUCCESS_MESSAGES = {
 
 /* ---- WISH MESSAGES ---- */
 export const WISH_MESSAGES = [
-  "One year older, ten times hotter.. ",
-  "May all your delulu come trululu.. ",
-  "Have a purrfect ♪(^∇^*) birthday.. ",
-  "A million extra wishes to you!.. ",
-  "You are a limited edition with unlimited potential.. ",
-  "You are flippin' awesome.. ",
-  "Wishing you a rizzful year ahead.. ",
-  "Roses are red, skies are blue.. I just wanna say Happy Birthday to you <3...",
-  "Hope your birthday lights up with dreams and stars...",
+  "Happy Birthday Kothii🐒..",
+  "One more year cute, one more year dangerous 😮‍💨..",
+  "Five months older, ten times hotter💋🔥.. ",
+  "To my special one, I LOVE YOU 💕..",
+  "Sorry.. for hurting you..",
+  "Thank you.. for being there for me..",
+  "May your year be full of peace, success, and me annoying you forever 😌..",
+  "I prayed for happiness and somehow got you..",
+  "I LOVE YOU more than words, reels, and sleep combined 😭💘..",
+  "You’re my favorite habit I never wanna quit 🤍..",
+  "I hope you enjoy your birthday this time... without me 🥹",
 ];
 // Deprecated: do not export a component from data file. Keep data exports only.
 
